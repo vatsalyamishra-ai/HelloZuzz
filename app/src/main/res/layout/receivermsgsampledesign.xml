@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:background="@drawable/receivermsgbg"
+    android:orientation="vertical"
+    android:gravity="center_vertical"
+    android:padding="10sp"
+    android:maxWidth="300sp"
+    android:minWidth="100sp"
+    android:maxHeight="400sp"
+    android:minHeight="60sp"
+    android:layout_margin="4sp"
+
+    >
+<TextView
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="Hello How are you doing?"
+    android:textColor="@color/black"
+    android:fontFamily="sans-serif"
+    android:textSize="16sp"
+    android:id="@+id/receivermsg"
+    android:inputType="textMultiLine"
+    android:maxWidth="280sp"
+    android:maxHeight="380sp"></TextView>
+<TextView
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:id="@+id/receivermsgtime"
+    android:layout_gravity="right"
+    android:text="12:30AM"
+    android:textColor="@color/c"></TextView>
+</LinearLayout>

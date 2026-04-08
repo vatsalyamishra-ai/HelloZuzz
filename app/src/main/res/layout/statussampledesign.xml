@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="horizontal"
+    android:background="@drawable/textboxbg"
+    android:padding="5sp">
+    <RelativeLayout
+        android:id="@+id/image_layout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="8dp"
+        android:layout_marginTop="8dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+
+        <de.hdodenhof.circleimageview.CircleImageView
+            android:layout_width="75dp"
+            android:layout_height="75dp"
+            android:layout_centerInParent="true"
+            android:padding="5dp"
+            android:src="@mipmap/ic_launcher"
+            android:id="@+id/statususerimg"/>
+
+        <com.devlomi.circularstatusview.CircularStatusView
+            android:id="@+id/circular_status_view"
+            android:layout_width="75dp"
+            android:layout_height="75dp"
+            android:layout_centerInParent="true"
+            app:portion_color="@color/e"
+            app:portion_spacing="4dp"
+            app:portion_width="4dp"
+            app:portions_count="40" />
+
+
+    </RelativeLayout>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:id="@+id/statususername"
+        android:text="Vatsalya"
+        android:gravity="center_vertical"
+        android:layout_marginLeft="10sp"
+        android:textColor="@color/g"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        ></TextView>
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:text="12:05PM"
+        android:id="@+id/statususertime"
+        android:textColor="@color/g"
+        android:gravity="right|bottom"
+        android:layout_marginRight="10sp"
+        android:layout_marginBottom="10sp"></TextView>
+
+
+</LinearLayout>

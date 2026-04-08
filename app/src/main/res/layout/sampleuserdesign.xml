@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="horizontal"
+    android:padding="3sp"
+    android:layout_margin="1sp"
+    android:background="@color/c">
+
+<de.hdodenhof.circleimageview.CircleImageView
+    android:layout_width="80sp"
+    android:layout_height="80sp"
+    android:padding="5sp"
+android:layout_gravity="center"
+    android:src="@drawable/iconsuser"
+    android:id="@+id/userprofilepic">
+</de.hdodenhof.circleimageview.CircleImageView>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="10sp"
+        android:gravity="center">
+<TextView
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="HelloZuzz.."
+    android:textSize="22sp"
+    android:textColor="@color/b"
+    android:id="@+id/username"
+    android:layout_gravity="center"
+    ></TextView>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Hello how are you doing..."
+            android:textColor="@color/e"
+            android:layout_gravity="center"
+            android:id="@+id/userlastmsg">
+
+        </TextView>
+    </LinearLayout>
+</LinearLayout>

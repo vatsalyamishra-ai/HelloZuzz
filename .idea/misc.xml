@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DesignSurface">
+    <option name="filePathToZoomLevelMap">
+      <map>
+        <entry key="..\:/HelloZuzz/app/src/main/res/layout/activity_message_detail.xml" value="0.6" />
+        <entry key="..\:/HelloZuzz/app/src/main/res/layout/sampleuserdesign.xml" value="0.24635416666666668" />
+        <entry key="..\:/HelloZuzz/app/src/main/res/layout/sendermsgsampledesign.xml" value="0.24635416666666668" />
+        <entry key="..\:/TPTCHATROOM/app/src/main/res/drawable/chatboxbg.xml" value="0.2275" />
+        <entry key="..\:/TPTCHATROOM/app/src/main/res/drawable/ic_baseline_arrow_back_24.xml" value="0.2275" />
+        <entry key="..\:/TPTCHATROOM/app/src/main/res/drawable/ic_baseline_flip_camera_ios_24.xml" value="0.2275" />
+        <entry key="..\:/TPTCHATROOM/app/src/main/res/drawable/ic_baseline_info_24.xml" value="0.2275" />
+        <entry key="..\:/TPTCHATROOM/app/src/main/res/drawable/ic_baseline_send_24.xml" value="0.2275" />
+        <entry key="..\:/TPTCHATROOM/app/src/main/res/drawable/loginbackbg.xml" value="0.2275" />
+        <entry key="..\:/TPTCHATROOM/app/src/main/res/drawable/receivermsgbg.xml" value="0.2275" />
+        <entry key="..\:/TPTCHATROOM/app/src/main/res/drawable/sendermsgbg.xml" value="0.2275" />
+        <entry key="..\:/TPTCHATROOM/app/src/main/res/drawable/textboxbg.xml" value="0.2275" />
+        <entry key="..\:/TPTCHATROOM/app/src/main/res/layout/activity_chat.xml" value="0.2526041666666667" />
+        <entry key="..\:/TPTCHATROOM/app/src/main/res/layout/activity_main.xml" value="0.2526041666666667" />
+        <entry key="..\:/TPTCHATROOM/app/src/main/res/layout/activity_message_detail.xml" value="0.2526041666666667" />
+        <entry key="..\:/TPTCHATROOM/app/src/main/res/layout/activity_sign_in.xml" value="0.2526041666666667" />
+        <entry key="..\:/TPTCHATROOM/app/src/main/res/layout/fragment_chat.xml" value="0.2526041666666667" />
+        <entry key="..\:/TPTCHATROOM/app/src/main/res/layout/fragment_profile.xml" value="0.264" />
+        <entry key="..\:/TPTCHATROOM/app/src/main/res/layout/fragment_stories.xml" value="0.2526041666666667" />
+        <entry key="..\:/TPTCHATROOM/app/src/main/res/layout/receivermsgsampledesign.xml" value="0.2526041666666667" />
+        <entry key="..\:/TPTCHATROOM/app/src/main/res/layout/sampleuserdesign.xml" value="0.536" />
+        <entry key="..\:/TPTCHATROOM/app/src/main/res/layout/sendermsgsampledesign.xml" value="0.2526041666666667" />
+        <entry key="..\:/TPTCHATROOM/app/src/main/res/layout/statussampledesign.xml" value="0.4" />
+        <entry key="..\:/TPTCHATROOM/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml" value="0.2275" />
+        <entry key="..\:/Techpile/HelloZuzz/app/src/main/res/layout/activity_chat.xml" value="0.22826086956521738" />
+        <entry key="..\:/Techpile/HelloZuzz/app/src/main/res/layout/activity_message_detail.xml" value="0.22826086956521738" />
+        <entry key="..\:/Techpile/HelloZuzz/app/src/main/res/layout/fragment_chat.xml" value="0.22826086956521738" />
+      </map>
+    </option>
+  </component>
+  <component name="ExternalStorageConfigurationManager" enabled="true" />
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_11" default="true" project-jdk-name="jbr-11" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/build/classes" />
+  </component>
+  <component name="ProjectType">
+    <option name="id" value="Android" />
+  </component>
+</project>

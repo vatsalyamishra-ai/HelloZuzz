@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "974531742164",
+    "project_id": "hellozuzz-277bd",
+    "storage_bucket": "hellozuzz-277bd.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:974531742164:android:cba5f24d032313272e6e41",
+        "android_client_info": {
+          "package_name": "com.app.HelloZuzz"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "974531742164-fv42i7kf9orgdbe0p9rjr7dd3qspc9tk.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDK9K-ro3zLeOvxcEcRXPkskyQ626q7wB8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "974531742164-fv42i7kf9orgdbe0p9rjr7dd3qspc9tk.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
